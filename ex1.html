@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ex1</title>
+</head>
+<body>
+    <h1>Ex1</h1>
+    
+    <script>
+      
+        let valor1 = parseFloat(prompt("Digite o primeiro valor:"));
+
+        let valor2 = parseFloat(prompt("Digite o segundo valor (maior que zero):"));
+
+         while (valor2 <= 0) {
+          alert("Valor inválido! O segundo valor deve ser maior que zero.");
+          valor2 = parseFloat(prompt("Digite novamente o segundo valor:"));
+        }
+
+         let resultado = valor1 / valor2;
+
+         alert("Resultado da divisão: " + resultado);
+
+    </script>
+    
+</body>
+</html>

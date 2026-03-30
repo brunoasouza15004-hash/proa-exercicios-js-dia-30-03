@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EX 6</title>
+</head>
+<body>
+    <script>
+    let aprovados = 0;
+    let reprovados = 0;
+let resposta;
+
+do {
+    // 1. Ler as duas notas
+    let nota1 = parseFloat(prompt("Digite a primeira nota:"));
+    let nota2 = parseFloat(prompt("Digite a segunda nota:"));
+
+    // 2. Calcular a média
+    let media = (nota1 + nota2) / 2;
+    document.write("Média final: " + media.toFixed(1) + "<br>");
+
+    // 3. Verificar aprovação (Nota >= 9.5)
+    if (media >= 9.5) {
+        aprovados++;
+        document.write("Status: APROVADO <br><br>");
+    } else {
+        reprovados++;
+        document.write("Status: REPROVADO <br><br>");
+    }
+
+    resposta = prompt("Calcular a média de outro aluno? (S/N)").toLowerCase();
+    
+    } while (resposta === "s");
+
+   
+    document.write("<hr>Total de alunos aprovados: " + aprovados + "<br>");
+    document.write("<hr>Total de alunos reprovados: " + reprovados + "<br>");
+</script>
+    
+</body>
+</html>
