@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ex 10</title>
+</head>
+<body>
+    <script>
+        let n = parseInt(prompt("Até qual tabuada você deseja imprimir?"));
+
+// O primeiro laço (i) escolhe o número da tabuada (ex: Tabuada do 1, do 2...)
+for (let i = 1; i <= n; i++) {
+    
+    document.write("<h4>Tabuada do " + i + "</h4>");
+
+    // O segundo laço (j) faz a multiplicação de 1 a 10 para o número atual (i)
+    for (let j = 1; j <= 10; j++) {
+        let resultado = i * j;
+        document.write(i + " x " + j + " = " + resultado + "<br>");
+    }
+
+    // Adiciona uma linha para separar as tabuadas visualmente
+    document.write("<hr>");
+}
+    </script>
+</body>
+</html>

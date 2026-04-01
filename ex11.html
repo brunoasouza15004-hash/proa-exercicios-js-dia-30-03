@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ex 11</title>
+</head>
+<body>
+    <script>
+        let dentroIntervalo = 0;
+let foraIntervalo = 0;
+
+// O laço roda exatamente 10 vezes
+for (let i = 1; i <= 10; i++) {
+    let valor = parseFloat(prompt("Digite o " + i + "º valor:"));
+
+    // Verificamos se o número está entre 24 e 42 (inclusive)
+    if (valor >= 24 && valor <= 42) {
+        dentroIntervalo++; // Adiciona 1 ao contador de "dentro"
+    } else {
+        foraIntervalo++;   // Adiciona 1 ao contador de "fora"
+    }
+}
+
+// Exibição dos resultados finais
+document.write("<h3>Resultado da Contagem:</h3>");
+document.write("Valores entre 24 e 42: " + dentroIntervalo + "<br>");
+document.write("Valores fora do intervalo: " + foraIntervalo);
+    </script>
+</body>
+</html>
